@@ -1,2 +1,3 @@
-# Expense_Tracker_Basic
-Expense_Tracker_Basic
+# Spendly — Expense Tracker
+
+A personal expense tracking web app built with Flask + SQLite + Jinja2.
